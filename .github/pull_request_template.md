@@ -1,27 +1,18 @@
-## Problem and change
+## Summary
 
-Explain the concrete problem and final behavior. Link the task: Closes #N for full completion, or Refs #N for partial work.
+Describe the problem and what changed. Link the relevant issue. Use `Closes #N` for a complete deliverable or `Refs #N` for partial work.
 
-## Prerequisite evidence
+## Dependencies
 
-List every Blocked by issue, its CLOSED state, and merged PR/commit. For a declared independent task, explain why it has no prerequisites.
-
-- [ ] Every prerequisite was CLOSED before implementation started; its deliverable was available on main.
-- [ ] Prerequisites remain CLOSED and this PR targets main.
+List any prerequisite issues and the commits that delivered them to `main`. For independent work, explain why it has no prerequisites.
 
 ## Verification
 
-Record exact commands and observed outcomes, including relevant invalid/failure cases. State checks not run and why. Link configurations, traces/results or an accessible manifest as appropriate.
+List the checks you ran and their results. Link reproducible evidence for changes to results, protocols, or schemas. Describe any remaining limitations.
 
-## Limitations
+## Review
 
-State remaining uncertainty or work outside this task. Do not claim planned experiments as completed results.
+- [ ] The author checked the diff and evidence.
+- [ ] An independent reviewer is identified.
 
-## AI assistance and human verification
-
-Describe tools used and what they helped with. Name actual human checks; do not prefill another person's approval.
-
-- [ ] Owner inspected the complete diff and the reported evidence.
-- [ ] A different teammate is designated to verify the latest commit before merge.
-
-The reviewer records the checked commit, commands and results in their review. Agent self-review does not replace teammate review. Follow [the collaboration guide](https://github.com/qikhcysa/dase7508-agent-privacy-boundaries/blob/main/docs/COLLABORATION.md).
+Disclose AI assistance when used and describe any human verification. See the [collaboration guide](https://github.com/qikhcysa/agent-privacy-boundaries/blob/main/docs/COLLABORATION.md).
