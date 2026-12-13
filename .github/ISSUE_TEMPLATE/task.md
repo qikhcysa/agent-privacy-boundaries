@@ -28,7 +28,7 @@ List relevant files, interfaces and constraints. Keep the task independently rev
 
 ## Start gate
 
-Implementation starts only after EVERY prerequisite issue is CLOSED and its required deliverable is on main. Compare this list with roadmap #27. Record prerequisite state and merged-PR/commit evidence before starting. See [collaboration guide](https://github.com/qikhcysa/dase7508-agent-privacy-boundaries/blob/main/docs/COLLABORATION.md).
+Implementation starts only after EVERY prerequisite issue is CLOSED and its required deliverable is on main. Compare this list with roadmap #27. Record prerequisite state and merged-PR/commit evidence before starting. See [collaboration guide](https://github.com/qikhcysa/agent-privacy-boundaries/blob/main/docs/COLLABORATION.md).
 
 ## Closure
 
